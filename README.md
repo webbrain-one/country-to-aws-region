@@ -1,3 +1,5 @@
+
+
 # country-to-aws-region
 JS library that helps get the closest AWS region from a country code
 
@@ -18,7 +20,7 @@ npm i country-to-aws-region
 ```js
 import { countryToAwsRegion } from 'country-to-aws-region';
 
-const countryCode = 'DE'; // Get the country code from your request headers for example
+const countryCode = 'DE'; // Get the country code from your request headers (e.g., Cloudflare's 'CF-IPCountry')
 
 console.log(countryToAwsRegion(countryCode)); // eu-central-1
 ```
@@ -30,7 +32,7 @@ Sometimes, you only want specific AWS regions to be available. In that case, you
 ```js
 import { countryToAwsRegion } from 'country-to-aws-region';
 
-const countryCode = 'DE'; // Get the country code from your request headers for example
+const countryCode = 'DE'; // Get the country code from your request headers (e.g., Cloudflare's 'CF-IPCountry')
 const regions = ['us-east-2', 'af-south-1'];
 
 console.log(countryToAwsRegion(countryCode, regions)); // us-east-2
